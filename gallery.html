@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <link rel="icon" href="heart-icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صورنا ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="gift-page-body">
+    
+    <div id="gallery-bg"></div>
+
+    <div class="gallery-wrapper">
+        <h1 class="page-title">أجمل لحظاتنا 📸</h1>
+        
+        <div class="grid-container">
+            <div class="polaroid-wrapper">
+                <img src="images/1.jpg" alt="صورة 1" class="gallery-img">
+                <p class="polaroid-caption">فخور فيكي ❤️</p>
+            </div>
+            <div class="polaroid-wrapper">
+                <img src="images/2.jpg" alt="صورة 2" class="gallery-img">
+                <p class="polaroid-caption">انتي اجمل صدفة 🌟</p>
+            </div>
+            <div class="polaroid-wrapper">
+                <img src="images/3.jpg" alt="صورة 3" class="gallery-img">
+                <p class="polaroid-caption">ضحكة بتجنن 😊</p>
+            </div>
+            <div class="polaroid-wrapper">
+                <img src="images/4.jpg" alt="صورة 4" class="gallery-img">
+                <p class="polaroid-caption">جميلة بكل تفاصيلك 🖤</p>
+            </div>
+            <div class="polaroid-wrapper">
+                <img src="images/5.jpg" alt="صورة 5" class="gallery-img">
+                <p class="polaroid-caption">أحلى اشيائي 💞</p>
+            </div>
+            <div class="polaroid-wrapper">
+                <img src="images/6.jpg" alt="صورة 6" class="gallery-img">
+                <p class="polaroid-caption">اجمل وردة 🌹</p>
+            </div>
+            <div class="polaroid-wrapper">
+                <img src="images/7.jpg" alt="صورة 7" class="gallery-img">
+                <p class="polaroid-caption">أجمل تفاصيلك 🌸</p>
+            </div>
+            <div class="polaroid-wrapper">
+                <img src="images/8.jpg" alt="صورة 8" class="gallery-img">
+                <p class="polaroid-caption">حياتي كلها ❤️</p>
+            </div>
+        </div>
+
+        <a href="gifts.html" class="back-btn" style="margin-top: 30px;">رجوع للهدايا 🔙</a>
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <span id="close-lightbox" class="close-btn">&times;</span>
+        <img id="lightbox-img" class="lightbox-content" src="">
+    </div>
+
+    <script src="js/effects.js"></script>
+    <script src="js/gallery.js"></script>
+    <script>
+        // تشغيل تأثير القلوب والنجوم
+        initBackground(['❤️', '✨', '💖', '📸'], 'gallery-bg');
+    </script>
+</body>
+</html>
